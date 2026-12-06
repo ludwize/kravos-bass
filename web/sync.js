@@ -1,5 +1,5 @@
 /*
- * Kravos Bas — progress sync between the web and the Android app.
+ * Bas — progress sync between the web and the Android app.
  * Same document format and merge rules as app/.../data/SyncDoc.kt; stored as a secret GitHub Gist (file kravos-bas.json)
  * on the user's own account, using a classic token with only the "gist" scope.
  */
@@ -7,7 +7,7 @@
   "use strict";
   const FILE = "kravos-bas.json";
   const API = "https://api.github.com";
-  const DESCRIPTION = "Kravos Bas — napredak (sinhronizacija telefon ↔ web)";
+  const DESCRIPTION = "Bas — napredak (sinhronizacija telefon ↔ web)";
   const TOKEN_URL = "https://github.com/settings/tokens/new?scopes=gist&description=Kravos%20Bas%20sinhronizacija";
 
   const empty = () => ({ reset: 0, lessons: {}, stats: {}, best: 0, bestT: 0 });

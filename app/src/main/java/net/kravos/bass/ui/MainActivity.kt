@@ -226,7 +226,7 @@ private fun App(prefs: Prefs, settings: Settings, openRequest: androidx.compose.
                 }
                 TopAppBar(
                     windowInsets = if (rel != null && Updater.isNewer(rel) && !upd.bannerHidden) androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0) else androidx.compose.material3.TopAppBarDefaults.windowInsets,
-                    title = { Text(if (tab == 0) "Kravos Bas" else TABS[tab].title) },
+                    title = { Text(if (tab == 0) "Bas" else TABS[tab].title) },
                     actions = { IconButton(onClick = { showSettings = true }) { Icon(Icons.Filled.Settings, "Podešavanja") } },
                 )
                 }

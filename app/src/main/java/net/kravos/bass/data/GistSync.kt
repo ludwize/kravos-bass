@@ -75,7 +75,7 @@ class GistSync(private val token: String) {
     companion object {
         const val API = "https://api.github.com"
         const val FILE = "kravos-bas.json"
-        const val DESCRIPTION = "Kravos Bas — napredak (sinhronizacija telefon ↔ web)"
+        const val DESCRIPTION = "Bas — napredak (sinhronizacija telefon ↔ web)"
         const val TOKEN_URL = "https://github.com/settings/tokens/new?scopes=gist&description=Kravos%20Bas%20sinhronizacija"
         private val JSON = "application/json".toMediaType()
     }

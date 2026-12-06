@@ -1,5 +1,5 @@
 /*
- * Kravos Bas — music theory, quizzes and lessons for the web edition.
+ * Bas — music theory, quizzes and lessons for the web edition.
  * A straight port of the Android app's music/ package (Theory.kt, Progressions.kt, Quiz.kt, Boards.kt, Lessons.kt),
  * so the site and the app teach exactly the same thing. Pitch class: 0 = C … 11 = H.
  */

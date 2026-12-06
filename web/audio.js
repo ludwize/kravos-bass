@@ -1,5 +1,5 @@
 /*
- * Kravos Bas — Web Audio: plucked bass (Karplus-Strong, pre-rendered), drum kit and a chord pad,
+ * Bas — Web Audio: plucked bass (Karplus-Strong, pre-rendered), drum kit and a chord pad,
  * plus the jam sequencer (same timeline as the app's JamSequencer: count-in, then the progression on loop).
  */
 (function (root) {

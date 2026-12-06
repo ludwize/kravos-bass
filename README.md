@@ -1,6 +1,6 @@
-# Kravos Bas
+# Bas
 
-Lična Android aplikacija za učenje teorije na bas gitari — fokus na primeni: od tonaliteta i akorda do improvizacije. Sideload, bez reklama, bez interneta.
+Lična Android aplikacija za učenje teorije na bas gitari — fokus na primeni: od tonaliteta i akorda do improvizacije. Sideload, bez reklama. (Ranije „Kravos Bas“; repo i paket `net.kravos.bass` su ostali isti.)
 
 ## Šta ima
 

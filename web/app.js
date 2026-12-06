@@ -1,4 +1,4 @@
-/* Kravos Bas — web edition UI. Hash routes: #/lekcije, #/lekcija/<id>, #/lekcija/<id>/kviz, #/vezbe, #/kviz/<KIND|mix|grupa:X>, #/akordi, #/tonalitet, #/dzem */
+/* Bas — web edition UI. Hash routes: #/lekcije, #/lekcija/<id>, #/lekcija/<id>/kviz, #/vezbe, #/kviz/<KIND|mix|grupa:X>, #/akordi, #/tonalitet, #/dzem */
 (function () {
   "use strict";
   const { P, Key, MODE, Chord, Q, Bass, PROGRESSIONS, SAFE, stepChord, romanLine, Boards, KINDS, KIND, makeQuestion, LESSONS, USAGE, EXPLORER, formula, I, mod12 } = window.KB;
@@ -264,7 +264,7 @@
       dzem: pageJam,
     };
     (pages[parts[0]] || pageLessons)();
-    document.title = ({ lekcije: "Lekcije", lekcija: "Lekcija", vezbe: "Vežbe", kviz: "Kviz", akordi: "Akordi", tonalitet: "Tonalitet", dzem: "Džem" }[parts[0]] || "Lekcije") + " · Kravos Bas";
+    document.title = ({ lekcije: "Lekcije", lekcija: "Lekcija", vezbe: "Vežbe", kviz: "Kviz", akordi: "Akordi", tonalitet: "Tonalitet", dzem: "Džem" }[parts[0]] || "Lekcije") + " · Bas";
   }
   window.addEventListener("hashchange", route);
 
